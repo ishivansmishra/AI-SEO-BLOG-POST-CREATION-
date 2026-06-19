@@ -1,0 +1,33 @@
+# Core
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+python-dotenv==1.0.1
+
+# Web scraping
+requests==2.32.2
+beautifulsoup4==4.12.3
+lxml==5.2.2
+
+# Optional: advanced scraping (install separately if needed)
+# playwright  
+
+# SEO / Trends
+# pytrends  (install separately: pip install pytrends)
+
+# AI
+google-generativeai==0.6.0
+
+# Dashboard & Reporting
+streamlit==1.35.0
+reportlab==4.2.0
+pandas==2.2.2
+plotly==5.22.0
+
+# Publishing
+python-wordpress-xmlrpc==2.3
+
+# Utilities
+httpx==0.27.0
+tenacity==8.3.0
+tqdm==4.66.4

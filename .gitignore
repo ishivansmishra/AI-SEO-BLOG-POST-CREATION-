@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.env
+*.env
+
+# Database
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated Output
+blogs/
+reports/
+*.pdf
+*.md.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Playwright
+.playwright/
+
+# Docker
+*.dockerignore
